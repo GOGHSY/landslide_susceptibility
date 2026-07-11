@@ -1,0 +1,9 @@
+{
+    "study_area": "Sindhupalchok",
+    "country": "Nepal",
+    "crs": "EPSG:4326",
+    "target_resolution": 30,
+    "dem": "COPERNICUS GLO-30",
+    "landcover": "ESA WorldCover v200",
+    "rainfall": "CHIRPS Daily (2015\u20132024)"
+}

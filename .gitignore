@@ -1,0 +1,9 @@
+# Data and models
+data/
+models/
+*.pkl
+*.h5
+*.joblib
+*.csv
+*.npy
+*.npz
